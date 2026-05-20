@@ -1,0 +1,15 @@
+C:\Nueva carpeta (2)\PracticaPF\bin\Debug\net10.0\MiProyecto.exe
+C:\Nueva carpeta (2)\PracticaPF\bin\Debug\net10.0\MiProyecto.deps.json
+C:\Nueva carpeta (2)\PracticaPF\bin\Debug\net10.0\MiProyecto.runtimeconfig.json
+C:\Nueva carpeta (2)\PracticaPF\bin\Debug\net10.0\MiProyecto.dll
+C:\Nueva carpeta (2)\PracticaPF\bin\Debug\net10.0\MiProyecto.pdb
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\MiProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\MiProyecto.AssemblyInfoInputs.cache
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\MiProyecto.AssemblyInfo.cs
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\MiProyecto.csproj.CoreCompileInputs.cache
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\MiProyecto.sourcelink.json
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\MiProyecto.dll
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\refint\MiProyecto.dll
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\MiProyecto.pdb
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\MiProyecto.genruntimeconfig.cache
+C:\Nueva carpeta (2)\PracticaPF\obj\Debug\net10.0\ref\MiProyecto.dll

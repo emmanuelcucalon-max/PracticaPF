@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\MiProyecto.csproj": {}
+    "C:\\Nueva carpeta (2)\\PracticaPF\\MiProyecto.csproj": {}
   },
   "projects": {
-    "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\MiProyecto.csproj": {
+    "C:\\Nueva carpeta (2)\\PracticaPF\\MiProyecto.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\MiProyecto.csproj",
+        "projectUniqueName": "C:\\Nueva carpeta (2)\\PracticaPF\\MiProyecto.csproj",
         "projectName": "MiProyecto",
-        "projectPath": "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\MiProyecto.csproj",
+        "projectPath": "C:\\Nueva carpeta (2)\\PracticaPF\\MiProyecto.csproj",
         "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\obj\\",
+        "outputPath": "C:\\Nueva carpeta (2)\\PracticaPF\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"
