@@ -4,6 +4,8 @@
 3 mostrar mayores de edad
 4 mostrar menores de edad*/
 
+int[] edades=new int[25];
+
 //1 ingresar edades
 
 
