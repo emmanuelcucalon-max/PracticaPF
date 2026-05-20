@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\MiProyecto.csproj": {}
+    "C:\\Program Files (x86)\\Programar\\C#\\PracticaPF\\MiProyecto.csproj": {}
   },
   "projects": {
-    "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\MiProyecto.csproj": {
+    "C:\\Program Files (x86)\\Programar\\C#\\PracticaPF\\MiProyecto.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\MiProyecto.csproj",
+        "projectUniqueName": "C:\\Program Files (x86)\\Programar\\C#\\PracticaPF\\MiProyecto.csproj",
         "projectName": "MiProyecto",
-        "projectPath": "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\MiProyecto.csproj",
-        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\USER\\Desktop\\PracticaPF\\MiProyecto\\obj\\",
+        "projectPath": "C:\\Program Files (x86)\\Programar\\C#\\PracticaPF\\MiProyecto.csproj",
+        "packagesPath": "C:\\Users\\proki\\.nuget\\packages\\",
+        "outputPath": "C:\\Program Files (x86)\\Programar\\C#\\PracticaPF\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\proki\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"

@@ -1,0 +1,15 @@
+C:\Program Files (x86)\Programar\C#\PracticaPF\bin\Debug\net10.0\MiProyecto.exe
+C:\Program Files (x86)\Programar\C#\PracticaPF\bin\Debug\net10.0\MiProyecto.deps.json
+C:\Program Files (x86)\Programar\C#\PracticaPF\bin\Debug\net10.0\MiProyecto.runtimeconfig.json
+C:\Program Files (x86)\Programar\C#\PracticaPF\bin\Debug\net10.0\MiProyecto.dll
+C:\Program Files (x86)\Programar\C#\PracticaPF\bin\Debug\net10.0\MiProyecto.pdb
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\MiProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\MiProyecto.AssemblyInfoInputs.cache
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\MiProyecto.AssemblyInfo.cs
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\MiProyecto.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\MiProyecto.sourcelink.json
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\MiProyecto.dll
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\refint\MiProyecto.dll
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\MiProyecto.pdb
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\MiProyecto.genruntimeconfig.cache
+C:\Program Files (x86)\Programar\C#\PracticaPF\obj\Debug\net10.0\ref\MiProyecto.dll
