@@ -1,0 +1,15 @@
+C:\Users\luisc\Desktop\PracticaPF\bin\Debug\net10.0\MiProyecto.exe
+C:\Users\luisc\Desktop\PracticaPF\bin\Debug\net10.0\MiProyecto.deps.json
+C:\Users\luisc\Desktop\PracticaPF\bin\Debug\net10.0\MiProyecto.runtimeconfig.json
+C:\Users\luisc\Desktop\PracticaPF\bin\Debug\net10.0\MiProyecto.dll
+C:\Users\luisc\Desktop\PracticaPF\bin\Debug\net10.0\MiProyecto.pdb
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\MiProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\MiProyecto.AssemblyInfoInputs.cache
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\MiProyecto.AssemblyInfo.cs
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\MiProyecto.csproj.CoreCompileInputs.cache
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\MiProyecto.sourcelink.json
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\MiProyecto.dll
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\refint\MiProyecto.dll
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\MiProyecto.pdb
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\MiProyecto.genruntimeconfig.cache
+C:\Users\luisc\Desktop\PracticaPF\obj\Debug\net10.0\ref\MiProyecto.dll
